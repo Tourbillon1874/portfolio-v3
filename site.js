@@ -2,7 +2,7 @@
 const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)]
 const movie=$('#movie'),host=$('#host'),dialog=$('dialog'),wavebox=$('#wave div')
 const ext='mp4'
-const media=id=>'media/'+id+'.'+ext,clock=t=>[Math.floor(t/60),Math.floor(t%60)].map(x=>String(x).padStart(2,'0')).join(':')
+const media=id=>'https://github.com/Tourbillon1874/portfolio-v3/releases/download/media-v1/'+id+'.mp4',clock=t=>[Math.floor(t/60),Math.floor(t%60)].map(x=>String(x).padStart(2,'0')).join(':')
 let en=new URLSearchParams(location.search).get('lang')==='en',voice=false,cc=true,macro=false,topic=2,mode='clip',active=null,home=null,activeLine=-1
 const tr=(a,b)=>en?b:a
 const put=(q,t)=>{if($(q).textContent!==t)$(q).textContent=t}
