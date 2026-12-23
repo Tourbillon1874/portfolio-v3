@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>肖人杰 · AI 技术美术作品集</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="style.css">
+<script defer src="cues.js"></script><script defer src="site.js"></script>
+</head>
+<body id="top">
+<header><div class="wrap row">
+<a class="brand" href="#top"><svg width="38" height="36" viewBox="0 0 40 36" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M1 30L18 4h5L6 30M12 30L29 4h5L17 30M24 22l6 8h7L27 16"/></svg><b data-en="Renjie Xiao">肖人杰</b></a>
+<nav><a href="#film" data-en="Films">影像</a><a href="#lab" data-en="Workflow">工作流</a><a href="#wing" data-en="Vector">矢量</a><a href="#space" data-en="Space">空间</a></nav>
+<button id="language">EN</button></div><i id="progress"></i></header>
+<main>
+<div class="hero"><div class="wrap">
+<div class="heroArt"><img src="media/heron.webp" alt=""><canvas id="dust"></canvas>
+<svg viewBox="0 0 600 620" fill="none" stroke="currentColor"><g transform="rotate(-35 300 310)"><ellipse cx="300" cy="310" rx="336" ry="152" opacity=".45" stroke-width=".7"/><ellipse cx="300" cy="310" rx="346" ry="165" stroke-dasharray="1 11" opacity=".5"/><path d="M-36 310a336 152 0 0 0 672 0" id="arc" stroke="none"/><circle r="3.5" fill="currentColor"><animateMotion dur="14s" repeatCount="indefinite"><mpath href="#arc"/></animateMotion></circle></g></svg></div>
+<div class="intro">
+<div class="eyebrow">AI TECHNICAL ARTIST　 /　 2026</div>
+<h1><span data-en="Human hands.">人工有尽</span><br><em data-en="Infinite reach.">智能无疆</em></h1>
+<p data-en="I design spaces, direct generative films and build the systems that bring them to life.">从建筑空间到生成影像，我设计镜头，也搭建镜头背后的生产系统。</p>
+<div class="actions"><button class="gold" id="watch"><span>▶</span> <b data-en="Play music film">播放音乐短片</b></button><a href="#lab" data-en="Explore the workflow　↘">拆解工作流　↘</a></div>
+</div>
+<div class="index">
+<a href="#film"><img src="media/rain.webp" alt=""><div><small>01 / FILM</small><b data-en="Rain & dialogue">雨夜与对白</b></div></a>
+<a href="#lab"><img src="media/host.webp" alt=""><div><small>02 / PROCESS</small><b data-en="Digital human">数字人讲解</b></div></a>
+<a href="#wing"><img src="media/bird1.webp" alt=""><div><small>03 / FORM</small><b data-en="Curve & feather">曲线与羽毛</b></div></a>
+<a href="#space"><img src="media/arch03.webp" alt=""><div><small>04 / SPACE</small><b data-en="Coastal light">海岸光影</b></div></a>
+</div></div></div>
+<section id="film"><div class="wrap cinema">
+<div class="screen"><video playsinline id="movie" preload="metadata" poster="media/rain.webp"></video><div class="subtitle" id="lyric"></div><button class="playOverlay" id="startMovie" aria-label="播放 / Play">▶</button></div>
+<div class="score">
+<div class="eyebrow">01　/　SELECTED FILMS</div>
+<div class="tabs"><button id="mvTab" class="on" data-en="Music film">故事 MV</button><button id="voiceTab" data-en="Trilingual dialogue">三语对白</button></div>
+<h2 id="filmTitle"></h2><p id="filmDesc"></p>
+<div id="lines"></div>
+<div id="wave"><div></div><input id="scrub" type="range" min="0" max="10000" value="0" aria-label="时间轴 / Seek"></div>
+<div class="actions transport"><button id="toggle"></button><code id="time"></code><button id="sound"></button><button id="cc"></button><button id="expand" data-en="Expand ↗">放大 ↗</button></div></div>
+</div></section>
+<section id="lab"><div class="wrap">
+<div class="heading"><div><div class="eyebrow">02　/　DIGITAL HUMAN</div><h2 data-en="Inside the workflow">数字人讲工作流</h2></div>
+<button class="pill" id="full" data-en="▶　Full take">▶　播放完整长镜</button></div>
+<div class="tabs" id="topics"></div>
+<div class="bench"><div class="hostDock"><div class="screen host"><video id="host" playsinline preload="metadata" poster="media/host.webp"></video><div class="subtitle" id="speech"></div><button class="playOverlay" id="talk" aria-label="口播 / Narration">▶</button></div>
+<div class="actions hostCtrl"><p id="mobileSub"></p><button id="excerpt"></button><button id="zoomHost" data-en="Expand ↗">放大 ↗</button></div></div>
+<div class="demo"><div class="row"><code id="topicNo"></code><small data-en="INTERACTIVE STUDY">交互示意</small></div><h3 id="point"></h3><p id="reason"></p>
+<div id="visual"></div><div id="tools"></div></div></div>
+</div></section>
+<section id="wing"><div class="wrap">
+<div class="heading"><div><div class="eyebrow">03　/　FORM & TEXTURE</div><h2 data-en="One wing, two ways">一只翅膀，两种画法</h2></div><button id="birdTalk" class="pill" data-en="▶　Play commentary">▶　听这段讲解</button></div>
+<div id="commentary" hidden><div id="dock"></div><div><p id="words"></p><button id="dismiss" data-en="End commentary ×">结束讲解 ×</button></div></div>
+<div class="pair">
+<div class="drawing"><div class="tag">01　/　SVG</div>
+<svg id="bird" viewBox="0 0 500 400" role="img" aria-label="骑车的鹈鹕 / Pelican on a bicycle">
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M0 20V0H20" fill="none" stroke="#183f37" stroke-width=".7" opacity=".19"/></pattern>
+<g id="wheel" fill="none" stroke="#173f39"><circle r="75" stroke-width="6"/><circle r="68" stroke-width="1.5"/><circle r="8" fill="#ffad4e" stroke-width="3"/></g></defs>
+<rect width="500" height="400" fill="url(#grid)"/>
+<circle cx="247" cy="180" r="159" fill="#f6be63" opacity=".45"/>
+<path d="M22 363H478" stroke="#173f39" stroke-width="2"/>
+<use href="#wheel" x="134" y="284"/><use href="#wheel" x="366" y="284"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M134 284L205 197L245 288L134 284M204 197L321 188L245 288M366 284L308 157H333Q358 160 337 179M205 197L192 173" stroke="#163f36" stroke-width="8"/>
+<path d="M168 174H212" stroke="#163f36" stroke-width="13"/><circle cx="245" cy="288" r="18" stroke="#173f39" stroke-width="4"/>
+<path d="M245 288l23 -26h15" stroke="#173f39" stroke-width="5"/>
+<path d="M204 161Q268 175 254 208L268 257L292 261L265 263L246 219L195 184" fill="#e38c41" stroke="#173f39" stroke-width="3"/>
+<path d="M73 168Q136 123 191 125C261 130 237 51 299 47Q329 42 344 74L318 96C290 100 311 134 331 157L295 157Q289 146 279 138Q248 203 139 163L99 177L109 165Z" fill="#fffcf1" stroke="#173f39" stroke-width="4"/>
+<path d="M326 71Q400 75 461 110Q344 152 312 86Z" fill="#f8a245" stroke="#173f39" stroke-width="4"/><path d="M319 82L459 110" stroke="#173f39" stroke-width="3"/>
+<circle cx="308" cy="70" r="6" fill="#173f39"/><circle cx="310" cy="68" r="2" fill="white"/>
+<path id="feathers" fill="#246253" stroke="#173f39" stroke-width="4"/>
+<g id="barbs" stroke="#f5d993" stroke-width="2.5"></g>
+<path id="control" stroke="#bc481c" stroke-width="1.8" stroke-dasharray="5 5"/>
+<circle cx="227" cy="138" r="5" fill="#fffcf1" stroke="#bc481c" stroke-width="3"/>
+<g id="knob" tabindex="0" role="slider" aria-label="翅膀 / Wing" aria-valuemin="20" aria-valuemax="195"><circle r="18" fill="#ea5f27" opacity=".2"/><circle r="9" fill="#ea5f27" stroke="white" stroke-width="3"/></g></g>
+</svg></div>
+<div class="photo"><img id="real" src="media/bird1.webp" alt="鹈鹕 / Pelican"><div class="tag">02　/　PIXEL</div></div>
+<div class="adjust"><p data-en="Move the orange handle. Only the wing changes.">拖橙色控制柄，只改翅膀的弧度。</p><div class="actions"><button id="reset" data-en="Reset">复位</button><label><span data-en="Zoom">放大</span> <output id="scale">1×</output><input aria-label="SVG 缩放 / Zoom" type="range" id="mag" min="1" max="12" value="1"></label></div></div>
+<div class="adjust"><p data-en="Look at the glow of the pouch and the branching barbs.">看喉囊透光，再看羽枝如何交错。</p><button id="macro"></button></div>
+</div></div></section>
+<section id="space"><div class="wrap"><div class="heading"><div><div class="eyebrow">04　/　SPATIAL STUDIES</div><h2 data-en="A walk through light">沿着光，走进建筑</h2></div><button class="pill" id="sync"></button></div>
+<div class="tabs" id="sets"><button class="on" data-en="Coastal gallery">海岸展廊</button><button data-en="Street & product">街景与产品</button></div>
+<div id="gallery"></div><div class="actions"><small data-en="Scrub all shots">同步拖动</small><input type="range" id="position" min="0" max="1000" value="0" aria-label="运镜 / Scrub"><output id="pct">0%</output></div>
+<p id="walk"></p>
+</div></section>
+</main>
+<footer class="wrap row"><strong data-en="Renjie Xiao　/　AI Technical Artist">肖人杰　/　AI 技术美术工程师</strong><span>xrj4869@qq.com</span><a href="#top" data-en="Back to top ↑">回到顶部 ↑</a></footer>
+<dialog><div id="stage"></div><div class="actions"><button id="pause"></button><code id="elapsed"></code><input id="seek" type="range" min="0" max="10000" value="0" aria-label="进度 / Seek"><button id="close" data-en="Close ×">关闭 ×</button></div></dialog>
+</body></html>
